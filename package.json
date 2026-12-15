@@ -1,0 +1,17 @@
+{
+  "name": "fma",
+  "version": "1.3.0",
+  "private": true,
+  "description": "FMA — Fərdi Maliyyə Analitikası",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemailer": "^6.9.16"
+  }
+}
